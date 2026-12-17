@@ -1,0 +1,17 @@
+{
+  "modelo": "Explique {{tema}} para {{publico}}. Use {{formato}} e finalize com uma pergunta.",
+  "opcoes": {
+    "tema": [
+      "fotossíntese",
+      "ciclo da água"
+    ],
+    "publico": [
+      "turma do sexto ano",
+      "professores"
+    ],
+    "formato": [
+      "uma analogia",
+      "três tópicos"
+    ]
+  }
+}
